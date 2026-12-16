@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # Demand & Replenishment Lab
@@ -215,3 +216,6 @@ The competition asks for all 19 course topics. This repository is honest about w
 Released under the [MIT License](LICENSE).
 
 </div>
+=======
+# math461-demand-replenishment-lab
+>>>>>>> aab405f3d332019f4459ddb41d0dbedc6d1274e5
